@@ -1,7 +1,7 @@
 import numpy as np
 import nnfs 
-from nnfs.datasets import spiral_data
-#from spiral_data import spiral_data
+#from nnfs.datasets import spiral_data
+from spiral_data import spiral_data
 nnfs.init()
 
 class Layer_Dense:
